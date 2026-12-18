@@ -124,7 +124,13 @@
   .ctable{width:100%;border-collapse:collapse;}
   .ctable th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.03em;color:var(--ink-soft);border-bottom:2px solid var(--line);padding:6px 8px;}
   .ctable td{padding:8px;border-bottom:1px solid var(--line);font-size:13px;vertical-align:top;}
-  .ctable tr:hover td{background:rgba(255,255,255,.03);}
+  table, tr, td, th{background-color:transparent;color:inherit;}
+  .ctable, .ctable tr, .ctable tbody, .ctable thead{background:transparent !important;}
+  .ctable td, .ctable th{background:var(--paper) !important;color:var(--ink);}
+  .ctable th{color:var(--ink-soft);}
+  .ctable tr:nth-child(even) td{background:var(--paper) !important;}
+  .ctable tr:hover td{background:#2A2240 !important;}
+  .man-t, .man-t tr, .man-t td{background:transparent !important;color:var(--ink);}
   .ctable .emp{font-weight:700;cursor:pointer;}
   .ctable .sub{font-size:11.5px;color:var(--ink-soft);}
   .tag.cl-prospect{background:#20263D;color:#9DB3DE;}
